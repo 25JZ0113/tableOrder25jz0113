@@ -10,7 +10,7 @@
     <title>ログイン</title>
 </head>
 <body>
-    <h1>ログイン</h1>
+    <h1>ログイン v2</h1>
 
     <%-- エラーメッセージ --%>
     <c:if test="${not empty errorMessage}">
